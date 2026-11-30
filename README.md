@@ -65,10 +65,8 @@ Total live hosts found: **4**, including the scanning machine.
 
 | Device | IP Address |
 |---|---|
-| Host 1 | `10.0.0.1` |
-| Host 2 | `10.0.0.4` |
-| Host 3 | `10.0.0.19` |
-| Host 4 | `10.0.0.5` |
+| Host 1 | `10.138.201.81` |
+| Host 2 | `10.212.134.6` |
 
 ![Live Hosts](images/live-hosts.png)
 
