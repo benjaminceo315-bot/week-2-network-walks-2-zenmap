@@ -1,4 +1,15 @@
 # Network Scanning with Zenmap - Cybersecurity Lab Project
+# NETWORKWALKS B084C - Week 2 PM1
+
+## Footprinting & Reconnaissance Report
+
+**Student:** benjamin obi chiemego  
+**Program:** Networkwalks Cybersecurity Internship  
+**Batch:** B084C  
+**Week:** 02  
+**Module:** PM1 - Footprinting, Reconnaissance and Network Scanning  
+**Target Domain:** `networkwalks.com`  
+**Operating System:** window
 
 ## Overview
 
@@ -94,21 +105,6 @@ Opened the Topology tab in Zenmap and exported the graphical network map as `net
 - Retrieved IP and MAC address information
 - Visualized network relationships
 - Exported the network topology as a PDF
-
-## Project Structure
-
-```text
-.
-├── README.md
-├── network_topology.pdf
-└── images/
-    ├── zenmap-installation.png
-    ├── ipconfig-output.png
-    ├── zenmap-scan.png
-    ├── live-hosts.png
-    ├── mac-addresses.png
-    └── network-topology.png
-```
 
 ## References
 
