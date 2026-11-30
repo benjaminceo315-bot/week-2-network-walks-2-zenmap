@@ -96,7 +96,7 @@ Total live hosts found: **4**, including the scanning machine.
 
 Opened the Topology tab in Zenmap and exported the graphical network map as `network_topology.pdf` using Save Graphic.
 
-![Network Topology](images/network-topology.png)
+![Network Topology](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/aff7c816f5930c1db9ce6f3c2733e9de82c4be16/.png)
 
 ## Key Findings
 
