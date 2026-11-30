@@ -48,7 +48,7 @@ ipconfig
 
 | Parameter | Value |
 |---|---|
-| IPv4 Address | `10.0.0.5` |
+| IPv4 Address | `10.212.134.6` |
 | Subnet Mask | `255.255.255.0` |
 | Network Subnet | `10.0.0.0/24` |
 
@@ -65,10 +65,8 @@ Performed a Ping Scan against:
 
 Zenmap identified active devices on the network.
 
-![Zenmap Scan](images/zenmap-scan.pnghttps://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20082018.png)
-
 ## Task 4: Number of Live Hosts
-![Zenmap Scan](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20082018.png)
+![Zenmap Scan](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/cd268e178b17db53ae065a0084e3f18f8c9004f5/Screenshot%202026-11-28%20082037.png)
 Total live hosts found: **4**, including the scanning machine.
 
 ## Task 5: Live Host IP Addresses
@@ -80,6 +78,8 @@ Total live hosts found: **4**, including the scanning machine.
 
 ![Live Hosts](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20082003.png
 )
+
+![image alt](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20082018.png)
 
 ## Task 6: Export Network Topology
 
