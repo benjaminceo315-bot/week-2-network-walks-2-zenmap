@@ -14,9 +14,6 @@
 ## Overview
 
 This project demonstrates using Zenmap, the graphical user interface (GUI) for Nmap, to discover live hosts on a local network, identify IP and MAC addresses, and visualize network topology.
-
-> **Scope:** Only scan networks and devices you own or have permission to assess.
-
 ## Objectives
 
 - Install Zenmap on Windows
@@ -38,7 +35,8 @@ Official download: https://nmap.org/download.html
 
 Downloaded and installed Zenmap from the official Nmap website. The installation included Nmap and Npcap.
 
-![Zenmap Installation](images/zenmap-installation.png)
+![Zenmap Installation](
+https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-29%20202538.png)
 
 ## Task 2: Find the Local IP Address and Subnet
 
@@ -54,7 +52,8 @@ ipconfig
 | Subnet Mask | `255.255.255.0` |
 | Network Subnet | `10.0.0.0/24` |
 
-![IP Configuration](images/ipconfig-output.png)
+![IP Configuration](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20081956.png
+)
 
 ## Task 3: Discover Live Hosts
 
@@ -66,10 +65,10 @@ Performed a Ping Scan against:
 
 Zenmap identified active devices on the network.
 
-![Zenmap Scan](images/zenmap-scan.png)
+![Zenmap Scan](images/zenmap-scan.pnghttps://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20082018.png)
 
 ## Task 4: Number of Live Hosts
-
+![Zenmap Scan](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20082018.png)
 Total live hosts found: **4**, including the scanning machine.
 
 ## Task 5: Live Host IP Addresses
@@ -79,20 +78,10 @@ Total live hosts found: **4**, including the scanning machine.
 | Host 1 | `10.138.201.81` |
 | Host 2 | `10.212.134.6` |
 
-![Live Hosts](images/live-hosts.png)
+![Live Hosts](https://github.com/benjaminceo315-bot/week-2-network-walks-2-zenmap/blob/c1194ed5f841904c38807b8a647cce9b610f1312/Screenshot%202026-11-28%20082003.png
+)
 
-## Task 6: MAC Addresses
-
-| IP Address | MAC Address |
-|---|---|
-| `10.0.0.1` | `00:50:56:E3:B3:2C` |
-| `10.0.0.4` | `00:0C:29:C0:94:8F` |
-| `10.0.0.19` | `00:50:56:E9:64:82` |
-| `10.0.0.5` | `00:0C:29:40:C0:93` |
-
-![MAC Addresses](images/mac-addresses.png)
-
-## Task 7: Export Network Topology
+## Task 6: Export Network Topology
 
 Opened the Topology tab in Zenmap and exported the graphical network map as `network_topology.pdf` using Save Graphic.
 
